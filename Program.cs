@@ -66,6 +66,8 @@ app.UseMiddleware<GlobalExceptionMiddleware>();
 
 app.UseHttpsRedirection();
 
+// CORS
+app.UseCors("AllowAngular");
 // Authentication & Authorization
 app.UseAuthentication();
 app.UseAuthorization();
