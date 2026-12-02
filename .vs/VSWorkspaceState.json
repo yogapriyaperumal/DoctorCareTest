@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\DoctorCare.Tests",
+    "\\DoctorCare.Tests\\Services",
+    "\\Doctorcare\\DTOs\\Doctor",
+    "\\Doctorcare\\Repositories\\Interfaces",
+    "\\Doctorcare\\Services\\Implementations",
+    "\\Doctorcare\\Services\\Interfaces"
+  ],
+  "SelectedNode": "\\DoctorCare.Tests\\Services\\ DoctorCreateRequestTests.cs",
+  "PreviewInSolutionExplorer": false
+}

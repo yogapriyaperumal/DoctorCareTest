@@ -1,0 +1,376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\DoctorCare.Tests\\Services\\ DoctorCreateRequestTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DoctorCare.Tests\\Services\\ DoctorCreateRequestTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\DoctorCare.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DoctorCare.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Repositories\\Interfaces\\IDoctorRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Repositories\\Interfaces\\IDoctorRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Exceptions\\NotFoundException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Exceptions\\NotFoundException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Models\\Doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Models\\Doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DTOs\\Doctor\\DoctorResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\DTOs\\Doctor\\DoctorResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DTOs\\Doctor\\DoctorCreateRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\DTOs\\Doctor\\DoctorCreateRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DoctorCare.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\DoctorCare.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Interfaces\\IDoctorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Services\\Interfaces\\IDoctorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Implementations\\DoctorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Services\\Implementations\\DoctorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Implementations\\AppointmentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Services\\Implementations\\AppointmentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\SpecialtiesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Controllers\\SpecialtiesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\PatientsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Controllers\\PatientsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\DoctorsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Controllers\\DoctorsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Controllers\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\AppointmentsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Controllers\\AppointmentsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Data\\DbSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Data\\DbSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doctorcare\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": " DoctorCreateRequestTests.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\DoctorCare.Tests\\Services\\ DoctorCreateRequestTests.cs",
+              "RelativeDocumentMoniker": "DoctorCare.Tests\\Services\\ DoctorCreateRequestTests.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\DoctorCare.Tests\\Services\\ DoctorCreateRequestTests.cs",
+              "RelativeToolTip": "DoctorCare.Tests\\Services\\ DoctorCreateRequestTests.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:38:24.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\DoctorCare.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "DoctorCare.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\DoctorCare.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "DoctorCare.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:19:38.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "RelativeToolTip": "Doctorcare\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:10:58.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Doctorcare\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:10:33.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Models\\Doctor.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Models\\Doctor.cs",
+              "RelativeToolTip": "Doctorcare\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:09:34.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DoctorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DTOs\\Doctor\\DoctorResponse.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\DTOs\\Doctor\\DoctorResponse.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DTOs\\Doctor\\DoctorResponse.cs",
+              "RelativeToolTip": "Doctorcare\\DTOs\\Doctor\\DoctorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:09:20.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorCreateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DTOs\\Doctor\\DoctorCreateRequest.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\DTOs\\Doctor\\DoctorCreateRequest.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DTOs\\Doctor\\DoctorCreateRequest.cs",
+              "RelativeToolTip": "Doctorcare\\DTOs\\Doctor\\DoctorCreateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:09:13.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoctorCare.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DoctorCare.csproj",
+              "RelativeDocumentMoniker": "Doctorcare\\DoctorCare.csproj",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\DoctorCare.csproj",
+              "RelativeToolTip": "Doctorcare\\DoctorCare.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T08:53:44.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Interfaces\\IDoctorService.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Services\\Interfaces\\IDoctorService.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Interfaces\\IDoctorService.cs",
+              "RelativeToolTip": "Doctorcare\\Services\\Interfaces\\IDoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T08:53:31.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Implementations\\DoctorService.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Services\\Implementations\\DoctorService.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Implementations\\DoctorService.cs",
+              "RelativeToolTip": "Doctorcare\\Services\\Implementations\\DoctorService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T08:53:16.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Implementations\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Services\\Implementations\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Services\\Implementations\\AppointmentService.cs",
+              "RelativeToolTip": "Doctorcare\\Services\\Implementations\\AppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:58:54.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Doctorcare\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:54:12.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SpecialtiesController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\SpecialtiesController.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Controllers\\SpecialtiesController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\SpecialtiesController.cs",
+              "RelativeToolTip": "Doctorcare\\Controllers\\SpecialtiesController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:58:37.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Doctorcare\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:54:09.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Controllers\\PatientsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "Doctorcare\\Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:58:25.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Controllers\\AppointmentsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "Doctorcare\\Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:54:05.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Controllers\\DoctorsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "Doctorcare\\Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T04:34:33.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Program.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Program.cs",
+              "RelativeToolTip": "Doctorcare\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T03:52:09.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Doctorcare\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "Doctorcare\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAUwBoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T03:51:55.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\appsettings.json",
+              "RelativeDocumentMoniker": "Doctorcare\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\HCL\\DoctorCareFinal\\Doctorcare\\appsettings.json",
+              "RelativeToolTip": "Doctorcare\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-28T03:56:24.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
